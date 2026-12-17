@@ -30,7 +30,7 @@ This project analyzes sales performance across 141 sales executives using Micros
 4. Use the slicer and PivotTables to explore the sales data.
 ## Dashboard Preview
 
-![Excel Sales Dashboard](sales performance dashboard.png)
+![Excel Sales Dashboard](https://github.com/Adarsh-Khatangale/excel-sales-performance-dashboard/blob/main/sales%20performence%20dashboard.png)
 
 ## Note
 The repository contains an Excel macro-enabled workbook. GitHub stores the workbook but does not execute Excel macros or render the interactive dashboard as a live web page. Open the file in desktop Microsoft Excel to use its interactive features.
