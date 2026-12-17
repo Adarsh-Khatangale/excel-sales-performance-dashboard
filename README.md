@@ -28,6 +28,9 @@ This project analyzes sales performance across 141 sales executives using Micros
 2. Open it in Microsoft Excel.
 3. If you trust the workbook, enable macros when prompted (the workbook contains a VBA project).
 4. Use the slicer and PivotTables to explore the sales data.
+## Dashboard Preview
+
+![Excel Sales Dashboard](sales performance dashboard.png)
 
 ## Note
 The repository contains an Excel macro-enabled workbook. GitHub stores the workbook but does not execute Excel macros or render the interactive dashboard as a live web page. Open the file in desktop Microsoft Excel to use its interactive features.
